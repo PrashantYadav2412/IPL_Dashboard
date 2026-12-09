@@ -1,0 +1,20 @@
+season_id,season_year,era_label,total_matches,orange_cap_player,purple_cap_player
+1,2008,Early Era (2008-2013),58,SE Marsh,Sohail Tanvir
+2,2009,Early Era (2008-2013),57,ML Hayden,RP Singh
+3,2010,Early Era (2008-2013),60,SR Tendulkar,PP Ojha
+4,2011,Early Era (2008-2013),73,CH Gayle,SL Malinga
+5,2012,Early Era (2008-2013),74,CH Gayle,M Morkel
+6,2013,Early Era (2008-2013),76,MEK Hussey,DJ Bravo
+7,2014,Middle Era (2014-2019),60,RV Uthappa,MM Sharma
+8,2015,Middle Era (2014-2019),59,DA Warner,DJ Bravo
+9,2016,Middle Era (2014-2019),60,V Kohli,B Kumar
+10,2017,Middle Era (2014-2019),59,DA Warner,B Kumar
+11,2018,Middle Era (2014-2019),60,KS Williamson,AJ Tye
+12,2019,Middle Era (2014-2019),60,DA Warner,Imran Tahir
+13,2020,Modern Era (2020-2026),60,KL Rahul,K Rabada
+14,2021,Modern Era (2020-2026),60,RD Gaikwad,HV Patel
+15,2022,Modern Era (2020-2026),74,JC Buttler,YS Chahal
+16,2023,Modern Era (2020-2026),74,Shubman Gill,Mohammed Shami
+17,2024,Modern Era (2020-2026),71,V Kohli,HV Patel
+18,2025,Modern Era (2020-2026),74,B Sai Sudharsan,M Prasidh Krishna
+19,2026,Modern Era (2020-2026),74,V Suryavanshi,K Rabada
