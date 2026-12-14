@@ -1,0 +1,487 @@
+{
+  "config": "{\"version\":\"5.55\",\"themeCollection\":{\"customTheme\":{\"name\":\"ipl_theme\",\"version\":\"5.55\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "name": "RegisteredResources",
+      "type": 1,
+      "items": [
+        {
+          "name": "ipl_theme",
+          "path": "ipl_theme.json",
+          "type": 202
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Executive Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionOverview",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 16,
+          "z": 1,
+          "width": 280,
+          "height": 74,
+          "tabOrder": 1,
+          "config": "{\"name\":\"715b4bc4d5a546c69999\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":16,\"z\":1,\"width\":280,\"height\":74,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_season.season_year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_season\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"season_year\"},\"Name\":\"dim_season.season_year\",\"NativeReferenceName\":\"season_year\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Season'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 316,
+          "y": 16,
+          "z": 2,
+          "width": 290,
+          "height": 74,
+          "tabOrder": 2,
+          "config": "{\"name\":\"777237099dba4107a7d4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":316,\"y\":16,\"z\":2,\"width\":290,\"height\":74,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_season.era_label\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_season\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"era_label\"},\"Name\":\"dim_season.era_label\",\"NativeReferenceName\":\"era_label\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Era'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 622,
+          "y": 16,
+          "z": 3,
+          "width": 320,
+          "height": 74,
+          "tabOrder": 3,
+          "config": "{\"name\":\"7e6546867eef480c8169\",\"layouts\":[{\"id\":0,\"position\":{\"x\":622,\"y\":16,\"z\":3,\"width\":320,\"height\":74,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_team.team_canonical\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_team\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"team_canonical\"},\"Name\":\"dim_team.team_canonical\",\"NativeReferenceName\":\"team_canonical\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Franchise'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 958,
+          "y": 16,
+          "z": 4,
+          "width": 302,
+          "height": 74,
+          "tabOrder": 4,
+          "config": "{\"name\":\"ecbc491ce5cc409db8b8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":958,\"y\":16,\"z\":4,\"width\":302,\"height\":74,\"tabOrder\":4}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_venue.city_clean\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_venue\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"city_clean\"},\"Name\":\"dim_venue.city_clean\",\"NativeReferenceName\":\"city_clean\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'City'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 104,
+          "z": 5,
+          "width": 236,
+          "height": 108,
+          "tabOrder": 5,
+          "config": "{\"name\":\"2c250bdcecb8482ab3fb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":104,\"z\":5,\"width\":236,\"height\":108,\"tabOrder\":5}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Matches (Bat)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Matches (Bat)\"},\"Name\":\"_Measures.Total Matches (Bat)\",\"NativeReferenceName\":\"Total Matches (Bat)\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Matches'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 270,
+          "y": 104,
+          "z": 6,
+          "width": 236,
+          "height": 108,
+          "tabOrder": 6,
+          "config": "{\"name\":\"61074ab57c664111b129\",\"layouts\":[{\"id\":0,\"position\":{\"x\":270,\"y\":104,\"z\":6,\"width\":236,\"height\":108,\"tabOrder\":6}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Runs\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Runs\"},\"Name\":\"_Measures.Total Runs\",\"NativeReferenceName\":\"Total Runs\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Runs'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 104,
+          "z": 7,
+          "width": 236,
+          "height": 108,
+          "tabOrder": 7,
+          "config": "{\"name\":\"3b497b0509ed4c3880de\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":104,\"z\":7,\"width\":236,\"height\":108,\"tabOrder\":7}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Wickets\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Wickets\"},\"Name\":\"_Measures.Total Wickets\",\"NativeReferenceName\":\"Total Wickets\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Wickets'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 770,
+          "y": 104,
+          "z": 8,
+          "width": 236,
+          "height": 108,
+          "tabOrder": 8,
+          "config": "{\"name\":\"95abc277caa2437fbcf3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":770,\"y\":104,\"z\":8,\"width\":236,\"height\":108,\"tabOrder\":8}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Batting Strike Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Strike Rate\"},\"Name\":\"_Measures.Batting Strike Rate\",\"NativeReferenceName\":\"Batting Strike Rate\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Overall Strike Rate'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1020,
+          "y": 104,
+          "z": 9,
+          "width": 240,
+          "height": 108,
+          "tabOrder": 9,
+          "config": "{\"name\":\"2e50005019b54ea18782\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":104,\"z\":9,\"width\":240,\"height\":108,\"tabOrder\":9}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Bowling Economy Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bowling Economy Rate\"},\"Name\":\"_Measures.Bowling Economy Rate\",\"NativeReferenceName\":\"Bowling Economy Rate\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Overall Economy'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 226,
+          "z": 10,
+          "width": 610,
+          "height": 474,
+          "tabOrder": 10,
+          "config": "{\"name\":\"b0cbd895182c40e8baef\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":226,\"z\":10,\"width\":610,\"height\":474,\"tabOrder\":10}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_player.player_name\"},{\"queryRef\":\"_Measures.Total Runs\"},{\"queryRef\":\"_Measures.Batting Average\"},{\"queryRef\":\"_Measures.Batting Strike Rate\"},{\"queryRef\":\"_Measures.Batting Runs Rank (Tie-Aware)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"dim_player\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"player_name\"},\"Name\":\"dim_player.player_name\",\"NativeReferenceName\":\"player_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Runs\"},\"Name\":\"_Measures.Total Runs\",\"NativeReferenceName\":\"Total Runs\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Average\"},\"Name\":\"_Measures.Batting Average\",\"NativeReferenceName\":\"Batting Average\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Strike Rate\"},\"Name\":\"_Measures.Batting Strike Rate\",\"NativeReferenceName\":\"Batting Strike Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Runs Rank (Tie-Aware)\"},\"Name\":\"_Measures.Batting Runs Rank (Tie-Aware)\",\"NativeReferenceName\":\"Batting Runs Rank (Tie-Aware)\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Orange Cap Leaders (Batting)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 226,
+          "z": 11,
+          "width": 610,
+          "height": 474,
+          "tabOrder": 11,
+          "config": "{\"name\":\"75a8d403d81c4226adb8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":226,\"z\":11,\"width\":610,\"height\":474,\"tabOrder\":11}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_player.player_name\"},{\"queryRef\":\"_Measures.Total Wickets\"},{\"queryRef\":\"_Measures.Bowling Economy Rate\"},{\"queryRef\":\"_Measures.Bowling Average\"},{\"queryRef\":\"_Measures.Bowling Wickets Rank (Tie-Aware)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"dim_player\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"player_name\"},\"Name\":\"dim_player.player_name\",\"NativeReferenceName\":\"player_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Wickets\"},\"Name\":\"_Measures.Total Wickets\",\"NativeReferenceName\":\"Total Wickets\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bowling Economy Rate\"},\"Name\":\"_Measures.Bowling Economy Rate\",\"NativeReferenceName\":\"Bowling Economy Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bowling Average\"},\"Name\":\"_Measures.Bowling Average\",\"NativeReferenceName\":\"Bowling Average\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bowling Wickets Rank (Tie-Aware)\"},\"Name\":\"_Measures.Bowling Wickets Rank (Tie-Aware)\",\"NativeReferenceName\":\"Bowling Wickets Rank (Tie-Aware)\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Purple Cap Leaders (Bowling)'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "config": "{}",
+      "displayName": "Player Cards & Phases",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionPlayerCards",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 16,
+          "z": 1,
+          "width": 400,
+          "height": 76,
+          "tabOrder": 1,
+          "config": "{\"name\":\"a4564b87053d4f42b264\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":16,\"z\":1,\"width\":400,\"height\":76,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_player.player_name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_player\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"player_name\"},\"Name\":\"dim_player.player_name\",\"NativeReferenceName\":\"player_name\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Select Player'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 440,
+          "y": 16,
+          "z": 2,
+          "width": 260,
+          "height": 76,
+          "tabOrder": 2,
+          "config": "{\"name\":\"46c3bda4861a4beb9c0a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":16,\"z\":2,\"width\":260,\"height\":76,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Highest Score Display\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Highest Score Display\"},\"Name\":\"_Measures.Highest Score Display\",\"NativeReferenceName\":\"Highest Score Display\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Highest Score'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 714,
+          "y": 16,
+          "z": 3,
+          "width": 266,
+          "height": 76,
+          "tabOrder": 3,
+          "config": "{\"name\":\"9a252ab105264217abe6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":714,\"y\":16,\"z\":3,\"width\":266,\"height\":76,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Fifties (50s)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Fifties (50s)\"},\"Name\":\"_Measures.Fifties (50s)\",\"NativeReferenceName\":\"Fifties (50s)\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Fifties (50s)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 994,
+          "y": 16,
+          "z": 4,
+          "width": 266,
+          "height": 76,
+          "tabOrder": 4,
+          "config": "{\"name\":\"ff6320134fdc4fd0b170\",\"layouts\":[{\"id\":0,\"position\":{\"x\":994,\"y\":16,\"z\":4,\"width\":266,\"height\":76,\"tabOrder\":4}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Hundreds (100s)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Hundreds (100s)\"},\"Name\":\"_Measures.Hundreds (100s)\",\"NativeReferenceName\":\"Hundreds (100s)\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Hundreds (100s)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 106,
+          "z": 5,
+          "width": 236,
+          "height": 108,
+          "tabOrder": 5,
+          "config": "{\"name\":\"488a858d59da4ca8b624\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":106,\"z\":5,\"width\":236,\"height\":108,\"tabOrder\":5}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Runs\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Runs\"},\"Name\":\"_Measures.Total Runs\",\"NativeReferenceName\":\"Total Runs\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Career Runs'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 270,
+          "y": 106,
+          "z": 6,
+          "width": 236,
+          "height": 108,
+          "tabOrder": 6,
+          "config": "{\"name\":\"b107e38a562142959c33\",\"layouts\":[{\"id\":0,\"position\":{\"x\":270,\"y\":106,\"z\":6,\"width\":236,\"height\":108,\"tabOrder\":6}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Batting Average\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Average\"},\"Name\":\"_Measures.Batting Average\",\"NativeReferenceName\":\"Batting Average\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Batting Average'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 520,
+          "y": 106,
+          "z": 7,
+          "width": 236,
+          "height": 108,
+          "tabOrder": 7,
+          "config": "{\"name\":\"bdfcd19b87e743168fd0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":106,\"z\":7,\"width\":236,\"height\":108,\"tabOrder\":7}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Batting Strike Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Strike Rate\"},\"Name\":\"_Measures.Batting Strike Rate\",\"NativeReferenceName\":\"Batting Strike Rate\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Strike Rate'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 770,
+          "y": 106,
+          "z": 8,
+          "width": 236,
+          "height": 108,
+          "tabOrder": 8,
+          "config": "{\"name\":\"0a2a7cc15381460c9906\",\"layouts\":[{\"id\":0,\"position\":{\"x\":770,\"y\":106,\"z\":8,\"width\":236,\"height\":108,\"tabOrder\":8}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Wickets\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Wickets\"},\"Name\":\"_Measures.Total Wickets\",\"NativeReferenceName\":\"Total Wickets\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Career Wickets'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1020,
+          "y": 106,
+          "z": 9,
+          "width": 240,
+          "height": 108,
+          "tabOrder": 9,
+          "config": "{\"name\":\"f7e28fa348cb4a7ca3d9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1020,\"y\":106,\"z\":9,\"width\":240,\"height\":108,\"tabOrder\":9}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Bowling Economy Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bowling Economy Rate\"},\"Name\":\"_Measures.Bowling Economy Rate\",\"NativeReferenceName\":\"Bowling Economy Rate\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Economy Rate'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 228,
+          "z": 10,
+          "width": 760,
+          "height": 472,
+          "tabOrder": 10,
+          "config": "{\"name\":\"d26306c0827c48a3b45a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":228,\"z\":10,\"width\":760,\"height\":472,\"tabOrder\":10}}],\"singleVisual\":{\"visualType\":\"lineClusteredColumnComboChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_season.season_year\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total Runs\"}],\"Y2\":[{\"queryRef\":\"_Measures.Batting Strike Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_season\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"season_year\"},\"Name\":\"dim_season.season_year\",\"NativeReferenceName\":\"season_year\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Runs\"},\"Name\":\"_Measures.Total Runs\",\"NativeReferenceName\":\"Total Runs\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Strike Rate\"},\"Name\":\"_Measures.Batting Strike Rate\",\"NativeReferenceName\":\"Batting Strike Rate\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Season-by-Season Trajectory (Runs & Strike Rate)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 796,
+          "y": 228,
+          "z": 11,
+          "width": 464,
+          "height": 472,
+          "tabOrder": 11,
+          "config": "{\"name\":\"fd8c30002bf84b939f38\",\"layouts\":[{\"id\":0,\"position\":{\"x\":796,\"y\":228,\"z\":11,\"width\":464,\"height\":472,\"tabOrder\":11}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"fact_deliveries.match_phase\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Phase Strike Rate\"},{\"queryRef\":\"_Measures.Phase Economy Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"fact_deliveries\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"match_phase\"},\"Name\":\"fact_deliveries.match_phase\",\"NativeReferenceName\":\"match_phase\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Phase Strike Rate\"},\"Name\":\"_Measures.Phase Strike Rate\",\"NativeReferenceName\":\"Phase Strike Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Phase Economy Rate\"},\"Name\":\"_Measures.Phase Economy Rate\",\"NativeReferenceName\":\"Phase Economy Rate\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Match Phase Breakdown (Powerplay / Middle / Death)'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "config": "{}",
+      "displayName": "Player Comparison",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionCompare",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 16,
+          "z": 1,
+          "width": 600,
+          "height": 74,
+          "tabOrder": 1,
+          "config": "{\"name\":\"767cc788cafa44ed824d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":16,\"z\":1,\"width\":600,\"height\":74,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_player_compare_a.player_name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_player_compare_a\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"player_name\"},\"Name\":\"dim_player_compare_a.player_name\",\"NativeReferenceName\":\"player_name\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player A'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 660,
+          "y": 16,
+          "z": 2,
+          "width": 600,
+          "height": 74,
+          "tabOrder": 2,
+          "config": "{\"name\":\"3dfb80e806de497bb299\",\"layouts\":[{\"id\":0,\"position\":{\"x\":660,\"y\":16,\"z\":2,\"width\":600,\"height\":74,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_player_compare_b.player_name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_player_compare_b\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"player_name\"},\"Name\":\"dim_player_compare_b.player_name\",\"NativeReferenceName\":\"player_name\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player B'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 104,
+          "z": 3,
+          "width": 194,
+          "height": 106,
+          "tabOrder": 3,
+          "config": "{\"name\":\"db1e822949b84322953f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":104,\"z\":3,\"width\":194,\"height\":106,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player A Runs\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player A Runs\"},\"Name\":\"_Measures.Player A Runs\",\"NativeReferenceName\":\"Player A Runs\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player A Runs'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 224,
+          "y": 104,
+          "z": 4,
+          "width": 194,
+          "height": 106,
+          "tabOrder": 4,
+          "config": "{\"name\":\"b8427faf19644129b5b4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":224,\"y\":104,\"z\":4,\"width\":194,\"height\":106,\"tabOrder\":4}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player A Batting Avg\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player A Batting Avg\"},\"Name\":\"_Measures.Player A Batting Avg\",\"NativeReferenceName\":\"Player A Batting Avg\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player A Avg'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 428,
+          "y": 104,
+          "z": 5,
+          "width": 192,
+          "height": 106,
+          "tabOrder": 5,
+          "config": "{\"name\":\"a9270e2ebd7649bb8a4d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":428,\"y\":104,\"z\":5,\"width\":192,\"height\":106,\"tabOrder\":5}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player A Strike Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player A Strike Rate\"},\"Name\":\"_Measures.Player A Strike Rate\",\"NativeReferenceName\":\"Player A Strike Rate\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player A SR'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 660,
+          "y": 104,
+          "z": 6,
+          "width": 194,
+          "height": 106,
+          "tabOrder": 6,
+          "config": "{\"name\":\"e4ad41d26ec54afbbb23\",\"layouts\":[{\"id\":0,\"position\":{\"x\":660,\"y\":104,\"z\":6,\"width\":194,\"height\":106,\"tabOrder\":6}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player B Runs\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player B Runs\"},\"Name\":\"_Measures.Player B Runs\",\"NativeReferenceName\":\"Player B Runs\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player B Runs'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 864,
+          "y": 104,
+          "z": 7,
+          "width": 194,
+          "height": 106,
+          "tabOrder": 7,
+          "config": "{\"name\":\"44e2f67bf2fa4d97a6d2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":864,\"y\":104,\"z\":7,\"width\":194,\"height\":106,\"tabOrder\":7}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player B Batting Avg\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player B Batting Avg\"},\"Name\":\"_Measures.Player B Batting Avg\",\"NativeReferenceName\":\"Player B Batting Avg\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player B Avg'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1068,
+          "y": 104,
+          "z": 8,
+          "width": 192,
+          "height": 106,
+          "tabOrder": 8,
+          "config": "{\"name\":\"436cb797a1114cb1a677\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1068,\"y\":104,\"z\":8,\"width\":192,\"height\":106,\"tabOrder\":8}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player B Strike Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player B Strike Rate\"},\"Name\":\"_Measures.Player B Strike Rate\",\"NativeReferenceName\":\"Player B Strike Rate\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player B SR'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 222,
+          "z": 9,
+          "width": 294,
+          "height": 100,
+          "tabOrder": 9,
+          "config": "{\"name\":\"3466699faede4053a5da\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":222,\"z\":9,\"width\":294,\"height\":100,\"tabOrder\":9}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player A Wickets\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player A Wickets\"},\"Name\":\"_Measures.Player A Wickets\",\"NativeReferenceName\":\"Player A Wickets\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player A Wickets'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 326,
+          "y": 222,
+          "z": 10,
+          "width": 294,
+          "height": 100,
+          "tabOrder": 10,
+          "config": "{\"name\":\"9e05a13c1ce84670b5cd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":326,\"y\":222,\"z\":10,\"width\":294,\"height\":100,\"tabOrder\":10}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player A Economy\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player A Economy\"},\"Name\":\"_Measures.Player A Economy\",\"NativeReferenceName\":\"Player A Economy\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player A Economy'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 660,
+          "y": 222,
+          "z": 11,
+          "width": 294,
+          "height": 100,
+          "tabOrder": 11,
+          "config": "{\"name\":\"c3b0de55ccee4a218b3d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":660,\"y\":222,\"z\":11,\"width\":294,\"height\":100,\"tabOrder\":11}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player B Wickets\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player B Wickets\"},\"Name\":\"_Measures.Player B Wickets\",\"NativeReferenceName\":\"Player B Wickets\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player B Wickets'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 966,
+          "y": 222,
+          "z": 12,
+          "width": 294,
+          "height": 100,
+          "tabOrder": 12,
+          "config": "{\"name\":\"8b992a78e4674118b8c5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":966,\"y\":222,\"z\":12,\"width\":294,\"height\":100,\"tabOrder\":12}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Player B Economy\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player B Economy\"},\"Name\":\"_Measures.Player B Economy\",\"NativeReferenceName\":\"Player B Economy\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Player B Economy'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 336,
+          "z": 13,
+          "width": 1240,
+          "height": 364,
+          "tabOrder": 13,
+          "config": "{\"name\":\"deebd12520e445d0946a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":336,\"z\":13,\"width\":1240,\"height\":364,\"tabOrder\":13}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"dim_season.season_year\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Player A Runs\"},{\"queryRef\":\"_Measures.Player B Runs\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_season\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"season_year\"},\"Name\":\"dim_season.season_year\",\"NativeReferenceName\":\"season_year\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player A Runs\"},\"Name\":\"_Measures.Player A Runs\",\"NativeReferenceName\":\"Player A Runs\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Player B Runs\"},\"Name\":\"_Measures.Player B Runs\",\"NativeReferenceName\":\"Player B Runs\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Season-by-Season Runs Overlay (Player A vs Player B)'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280
+    },
+    {
+      "config": "{}",
+      "displayName": "Data Quality & Audit",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionAudit",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 16,
+          "z": 1,
+          "width": 300,
+          "height": 74,
+          "tabOrder": 1,
+          "config": "{\"name\":\"4674d7fa89ac43acb006\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":16,\"z\":1,\"width\":300,\"height\":74,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_season.season_year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"dim_season\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"season_year\"},\"Name\":\"dim_season.season_year\",\"NativeReferenceName\":\"season_year\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Season Filter'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 340,
+          "y": 16,
+          "z": 2,
+          "width": 220,
+          "height": 74,
+          "tabOrder": 2,
+          "config": "{\"name\":\"ee5d79061edb4c599b47\",\"layouts\":[{\"id\":0,\"position\":{\"x\":340,\"y\":16,\"z\":2,\"width\":220,\"height\":74,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Not Outs\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Not Outs\"},\"Name\":\"_Measures.Total Not Outs\",\"NativeReferenceName\":\"Total Not Outs\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Not-Out Innings'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 574,
+          "y": 16,
+          "z": 3,
+          "width": 220,
+          "height": 74,
+          "tabOrder": 3,
+          "config": "{\"name\":\"41f1b7d34c2d4df784d7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":574,\"y\":16,\"z\":3,\"width\":220,\"height\":74,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Three Wicket Hauls\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Three Wicket Hauls\"},\"Name\":\"_Measures.Three Wicket Hauls\",\"NativeReferenceName\":\"Three Wicket Hauls\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'3W Hauls'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 808,
+          "y": 16,
+          "z": 4,
+          "width": 220,
+          "height": 74,
+          "tabOrder": 4,
+          "config": "{\"name\":\"5c1d588eac6d4620aac0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":808,\"y\":16,\"z\":4,\"width\":220,\"height\":74,\"tabOrder\":4}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Four Wicket Hauls\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Four Wicket Hauls\"},\"Name\":\"_Measures.Four Wicket Hauls\",\"NativeReferenceName\":\"Four Wicket Hauls\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'4W Hauls'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1042,
+          "y": 16,
+          "z": 5,
+          "width": 218,
+          "height": 74,
+          "tabOrder": 5,
+          "config": "{\"name\":\"632fd729a2aa4a08a783\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1042,\"y\":16,\"z\":5,\"width\":218,\"height\":74,\"tabOrder\":5}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Boundary Runs %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Boundary Runs %\"},\"Name\":\"_Measures.Boundary Runs %\",\"NativeReferenceName\":\"Boundary Runs %\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Boundary Runs %'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 106,
+          "z": 6,
+          "width": 610,
+          "height": 594,
+          "tabOrder": 6,
+          "config": "{\"name\":\"ebec2b57e48942118744\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":106,\"z\":6,\"width\":610,\"height\":594,\"tabOrder\":6}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_player.player_name\"},{\"queryRef\":\"_Measures.Total Innings (Bat)\"},{\"queryRef\":\"_Measures.Total Runs\"},{\"queryRef\":\"_Measures.Batting Average\"},{\"queryRef\":\"_Measures.Batting Strike Rate\"},{\"queryRef\":\"_Measures.Batting Runs Rank (Tie-Aware)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"dim_player\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"player_name\"},\"Name\":\"dim_player.player_name\",\"NativeReferenceName\":\"player_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Innings (Bat)\"},\"Name\":\"_Measures.Total Innings (Bat)\",\"NativeReferenceName\":\"Total Innings (Bat)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Runs\"},\"Name\":\"_Measures.Total Runs\",\"NativeReferenceName\":\"Total Runs\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Average\"},\"Name\":\"_Measures.Batting Average\",\"NativeReferenceName\":\"Batting Average\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Strike Rate\"},\"Name\":\"_Measures.Batting Strike Rate\",\"NativeReferenceName\":\"Batting Strike Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Batting Runs Rank (Tie-Aware)\"},\"Name\":\"_Measures.Batting Runs Rank (Tie-Aware)\",\"NativeReferenceName\":\"Batting Runs Rank (Tie-Aware)\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Batting Verification & Undefeated/Zero-Ball Edge Cases'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 106,
+          "z": 7,
+          "width": 610,
+          "height": 594,
+          "tabOrder": 7,
+          "config": "{\"name\":\"39d039dcd3084527bd13\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":106,\"z\":7,\"width\":610,\"height\":594,\"tabOrder\":7}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"dim_player.player_name\"},{\"queryRef\":\"_Measures.Total Overs Display\"},{\"queryRef\":\"_Measures.Total Wickets\"},{\"queryRef\":\"_Measures.Bowling Economy Rate\"},{\"queryRef\":\"_Measures.Bowling Average\"},{\"queryRef\":\"_Measures.Bowling Wickets Rank (Tie-Aware)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"p\",\"Entity\":\"dim_player\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"p\"}},\"Property\":\"player_name\"},\"Name\":\"dim_player.player_name\",\"NativeReferenceName\":\"player_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Overs Display\"},\"Name\":\"_Measures.Total Overs Display\",\"NativeReferenceName\":\"Total Overs Display\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Wickets\"},\"Name\":\"_Measures.Total Wickets\",\"NativeReferenceName\":\"Total Wickets\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bowling Economy Rate\"},\"Name\":\"_Measures.Bowling Economy Rate\",\"NativeReferenceName\":\"Bowling Economy Rate\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bowling Average\"},\"Name\":\"_Measures.Bowling Average\",\"NativeReferenceName\":\"Bowling Average\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Bowling Wickets Rank (Tie-Aware)\"},\"Name\":\"_Measures.Bowling Wickets Rank (Tie-Aware)\",\"NativeReferenceName\":\"Bowling Wickets Rank (Tie-Aware)\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Bowling Verification & Tied-Rank Audit'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280
+    }
+  ]
+}

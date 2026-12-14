@@ -1,0 +1,61 @@
+{
+  "name": "IPL Broadcast Dark & Gold",
+  "dataColors": [
+    "#F59E0B",
+    "#38BDF8",
+    "#10B981",
+    "#A855F7",
+    "#F43F5E",
+    "#EC4899",
+    "#14B8A6",
+    "#EAB308"
+  ],
+  "background": "#0B1120",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#F59E0B",
+  "good": "#10B981",
+  "neutral": "#38BDF8",
+  "bad": "#EF4444",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#111827" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#1E293B" } },
+            "radius": 10
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#F8FAFC" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 13
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "calloutValue": [
+          {
+            "color": { "solid": { "color": "#F59E0B" } },
+            "fontSize": 28
+          }
+        ],
+        "categoryLabel": [
+          {
+            "color": { "solid": { "color": "#94A3B8" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}

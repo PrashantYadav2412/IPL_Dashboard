@@ -1,0 +1,1017 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "dim_season",
+        "columns": [
+          {
+            "name": "season_id",
+            "dataType": "int64",
+            "sourceColumn": "season_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "season_year",
+            "dataType": "int64",
+            "sourceColumn": "season_year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "era_label",
+            "dataType": "string",
+            "sourceColumn": "era_label"
+          },
+          {
+            "name": "total_matches",
+            "dataType": "int64",
+            "sourceColumn": "total_matches"
+          },
+          {
+            "name": "orange_cap_player",
+            "dataType": "string",
+            "sourceColumn": "orange_cap_player"
+          },
+          {
+            "name": "purple_cap_player",
+            "dataType": "string",
+            "sourceColumn": "purple_cap_player"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_season_partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\gross\\\\OneDrive\\\\Desktop\\\\New folder\\\\IPL_Dashboard\\\\data\\\\processed\\\\dim_season.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed1 = Table.TransformColumnTypes(Promoted, {{\"season_id\", Int64.Type}, {\"season_year\", Int64.Type}, {\"era_label\", type text}, {\"total_matches\", Int64.Type}, {\"orange_cap_player\", type text}, {\"purple_cap_player\", type text}}, \"en-US\")",
+                "in",
+                "    Typed1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_team",
+        "columns": [
+          {
+            "name": "team_id",
+            "dataType": "int64",
+            "sourceColumn": "team_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "team_canonical",
+            "dataType": "string",
+            "sourceColumn": "team_canonical"
+          },
+          {
+            "name": "team_short",
+            "dataType": "string",
+            "sourceColumn": "team_short"
+          },
+          {
+            "name": "is_active",
+            "dataType": "int64",
+            "sourceColumn": "is_active"
+          },
+          {
+            "name": "legacy_names",
+            "dataType": "string",
+            "sourceColumn": "legacy_names"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_team_partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\gross\\\\OneDrive\\\\Desktop\\\\New folder\\\\IPL_Dashboard\\\\data\\\\processed\\\\dim_team.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed1 = Table.TransformColumnTypes(Promoted, {{\"team_id\", Int64.Type}, {\"team_canonical\", type text}, {\"team_short\", type text}, {\"is_active\", Int64.Type}, {\"legacy_names\", type text}}, \"en-US\")",
+                "in",
+                "    Typed1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_venue",
+        "columns": [
+          {
+            "name": "venue_id",
+            "dataType": "int64",
+            "sourceColumn": "venue_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "venue_canonical",
+            "dataType": "string",
+            "sourceColumn": "venue_canonical"
+          },
+          {
+            "name": "city_clean",
+            "dataType": "string",
+            "sourceColumn": "city_clean"
+          },
+          {
+            "name": "country",
+            "dataType": "string",
+            "sourceColumn": "country"
+          },
+          {
+            "name": "raw_variants_count",
+            "dataType": "int64",
+            "sourceColumn": "raw_variants_count"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_venue_partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\gross\\\\OneDrive\\\\Desktop\\\\New folder\\\\IPL_Dashboard\\\\data\\\\processed\\\\dim_venue.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed1 = Table.TransformColumnTypes(Promoted, {{\"venue_id\", Int64.Type}, {\"venue_canonical\", type text}, {\"city_clean\", type text}, {\"country\", type text}, {\"raw_variants_count\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_player",
+        "columns": [
+          {
+            "name": "player_id",
+            "dataType": "int64",
+            "sourceColumn": "player_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "player_name",
+            "dataType": "string",
+            "sourceColumn": "player_name"
+          },
+          {
+            "name": "primary_role",
+            "dataType": "string",
+            "sourceColumn": "primary_role"
+          },
+          {
+            "name": "first_season",
+            "dataType": "int64",
+            "sourceColumn": "first_season"
+          },
+          {
+            "name": "last_season",
+            "dataType": "int64",
+            "sourceColumn": "last_season"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_player_partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\gross\\\\OneDrive\\\\Desktop\\\\New folder\\\\IPL_Dashboard\\\\data\\\\processed\\\\dim_player.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed1 = Table.TransformColumnTypes(Promoted, {{\"player_id\", Int64.Type}, {\"player_name\", type text}, {\"primary_role\", type text}, {\"first_season\", type number}, {\"last_season\", type number}}, \"en-US\"),",
+                "    Typed2 = Table.TransformColumnTypes(Typed1, {{\"first_season\", Int64.Type}, {\"last_season\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_match",
+        "columns": [
+          {
+            "name": "match_id",
+            "dataType": "int64",
+            "sourceColumn": "match_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "season_id",
+            "dataType": "int64",
+            "sourceColumn": "season_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "season_year",
+            "dataType": "int64",
+            "sourceColumn": "season_year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "match_date",
+            "dataType": "dateTime",
+            "sourceColumn": "match_date"
+          },
+          {
+            "name": "venue_id",
+            "dataType": "int64",
+            "sourceColumn": "venue_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "team1_id",
+            "dataType": "int64",
+            "sourceColumn": "team1_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "team2_id",
+            "dataType": "int64",
+            "sourceColumn": "team2_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "toss_winner_id",
+            "dataType": "int64",
+            "sourceColumn": "toss_winner_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "toss_decision",
+            "dataType": "string",
+            "sourceColumn": "toss_decision"
+          },
+          {
+            "name": "result_type",
+            "dataType": "string",
+            "sourceColumn": "result_type"
+          },
+          {
+            "name": "winner_team_id",
+            "dataType": "int64",
+            "sourceColumn": "winner_team_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_super_over_tie",
+            "dataType": "int64",
+            "sourceColumn": "is_super_over_tie"
+          },
+          {
+            "name": "player_of_match_id",
+            "dataType": "int64",
+            "sourceColumn": "player_of_match_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "match_label",
+            "dataType": "string",
+            "sourceColumn": "match_label"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_match_partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\gross\\\\OneDrive\\\\Desktop\\\\New folder\\\\IPL_Dashboard\\\\data\\\\processed\\\\dim_match.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed1 = Table.TransformColumnTypes(Promoted, {{\"match_id\", Int64.Type}, {\"season_id\", Int64.Type}, {\"season_year\", Int64.Type}, {\"match_date\", type date}, {\"venue_id\", Int64.Type}, {\"team1_id\", Int64.Type}, {\"team2_id\", Int64.Type}, {\"toss_winner_id\", type number}, {\"toss_decision\", type text}, {\"result_type\", type text}, {\"winner_team_id\", type number}, {\"is_super_over_tie\", Int64.Type}, {\"player_of_match_id\", type number}, {\"match_label\", type text}}, \"en-US\"),",
+                "    Typed2 = Table.TransformColumnTypes(Typed1, {{\"toss_winner_id\", Int64.Type}, {\"winner_team_id\", Int64.Type}, {\"player_of_match_id\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_player_match_batting",
+        "columns": [
+          {
+            "name": "match_id",
+            "dataType": "int64",
+            "sourceColumn": "match_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "innings_no",
+            "dataType": "int64",
+            "sourceColumn": "innings_no",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batter_id",
+            "dataType": "int64",
+            "sourceColumn": "batter_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "season_id",
+            "dataType": "int64",
+            "sourceColumn": "season_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batting_team_id",
+            "dataType": "int64",
+            "sourceColumn": "batting_team_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "opponent_team_id",
+            "dataType": "int64",
+            "sourceColumn": "opponent_team_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "runs_scored",
+            "dataType": "int64",
+            "sourceColumn": "runs_scored"
+          },
+          {
+            "name": "balls_faced",
+            "dataType": "int64",
+            "sourceColumn": "balls_faced"
+          },
+          {
+            "name": "fours",
+            "dataType": "int64",
+            "sourceColumn": "fours"
+          },
+          {
+            "name": "sixes",
+            "dataType": "int64",
+            "sourceColumn": "sixes"
+          },
+          {
+            "name": "dot_balls_faced",
+            "dataType": "int64",
+            "sourceColumn": "dot_balls_faced"
+          },
+          {
+            "name": "raw_deliveries",
+            "dataType": "int64",
+            "sourceColumn": "raw_deliveries"
+          },
+          {
+            "name": "is_dismissed",
+            "dataType": "int64",
+            "sourceColumn": "is_dismissed"
+          },
+          {
+            "name": "is_not_out",
+            "dataType": "int64",
+            "sourceColumn": "is_not_out"
+          },
+          {
+            "name": "dismissal_kind",
+            "dataType": "string",
+            "sourceColumn": "dismissal_kind"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_player_match_batting_partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\gross\\\\OneDrive\\\\Desktop\\\\New folder\\\\IPL_Dashboard\\\\data\\\\processed\\\\fact_player_match_batting.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed1 = Table.TransformColumnTypes(Promoted, {{\"match_id\", Int64.Type}, {\"innings_no\", Int64.Type}, {\"batter_id\", Int64.Type}, {\"season_id\", Int64.Type}, {\"batting_team_id\", Int64.Type}, {\"opponent_team_id\", Int64.Type}, {\"runs_scored\", Int64.Type}, {\"balls_faced\", Int64.Type}, {\"fours\", Int64.Type}, {\"sixes\", Int64.Type}, {\"dot_balls_faced\", Int64.Type}, {\"raw_deliveries\", Int64.Type}, {\"is_dismissed\", Int64.Type}, {\"is_not_out\", Int64.Type}, {\"dismissal_kind\", type text}}, \"en-US\")",
+                "in",
+                "    Typed1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_player_match_bowling",
+        "columns": [
+          {
+            "name": "match_id",
+            "dataType": "int64",
+            "sourceColumn": "match_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "innings_no",
+            "dataType": "int64",
+            "sourceColumn": "innings_no",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "bowler_id",
+            "dataType": "int64",
+            "sourceColumn": "bowler_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "season_id",
+            "dataType": "int64",
+            "sourceColumn": "season_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "bowling_team_id",
+            "dataType": "int64",
+            "sourceColumn": "bowling_team_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "opponent_team_id",
+            "dataType": "int64",
+            "sourceColumn": "opponent_team_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "legal_balls",
+            "dataType": "int64",
+            "sourceColumn": "legal_balls"
+          },
+          {
+            "name": "runs_conceded",
+            "dataType": "int64",
+            "sourceColumn": "runs_conceded"
+          },
+          {
+            "name": "wickets_taken",
+            "dataType": "int64",
+            "sourceColumn": "wickets_taken"
+          },
+          {
+            "name": "dot_balls_bowled",
+            "dataType": "int64",
+            "sourceColumn": "dot_balls_bowled"
+          },
+          {
+            "name": "wides_count",
+            "dataType": "int64",
+            "sourceColumn": "wides_count"
+          },
+          {
+            "name": "noballs_count",
+            "dataType": "int64",
+            "sourceColumn": "noballs_count"
+          },
+          {
+            "name": "is_3w_haul",
+            "dataType": "int64",
+            "sourceColumn": "is_3w_haul"
+          },
+          {
+            "name": "is_4w_haul",
+            "dataType": "int64",
+            "sourceColumn": "is_4w_haul"
+          },
+          {
+            "name": "is_5w_haul",
+            "dataType": "int64",
+            "sourceColumn": "is_5w_haul"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_player_match_bowling_partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\gross\\\\OneDrive\\\\Desktop\\\\New folder\\\\IPL_Dashboard\\\\data\\\\processed\\\\fact_player_match_bowling.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed1 = Table.TransformColumnTypes(Promoted, {{\"match_id\", Int64.Type}, {\"innings_no\", Int64.Type}, {\"bowler_id\", Int64.Type}, {\"season_id\", Int64.Type}, {\"bowling_team_id\", Int64.Type}, {\"opponent_team_id\", Int64.Type}, {\"legal_balls\", Int64.Type}, {\"runs_conceded\", Int64.Type}, {\"wickets_taken\", Int64.Type}, {\"dot_balls_bowled\", Int64.Type}, {\"wides_count\", Int64.Type}, {\"noballs_count\", Int64.Type}, {\"is_3w_haul\", Int64.Type}, {\"is_4w_haul\", Int64.Type}, {\"is_5w_haul\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_deliveries",
+        "columns": [
+          {
+            "name": "delivery_id",
+            "dataType": "int64",
+            "sourceColumn": "delivery_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "match_id",
+            "dataType": "int64",
+            "sourceColumn": "match_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "season_id",
+            "dataType": "int64",
+            "sourceColumn": "season_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "innings_no",
+            "dataType": "int64",
+            "sourceColumn": "innings_no",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "over_num",
+            "dataType": "int64",
+            "sourceColumn": "over_num",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ball_num",
+            "dataType": "int64",
+            "sourceColumn": "ball_num",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "match_phase",
+            "dataType": "string",
+            "sourceColumn": "match_phase"
+          },
+          {
+            "name": "batter_id",
+            "dataType": "int64",
+            "sourceColumn": "batter_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "bowler_id",
+            "dataType": "int64",
+            "sourceColumn": "bowler_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "non_striker_id",
+            "dataType": "int64",
+            "sourceColumn": "non_striker_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batting_team_id",
+            "dataType": "int64",
+            "sourceColumn": "batting_team_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "bowling_team_id",
+            "dataType": "int64",
+            "sourceColumn": "bowling_team_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "extra_type",
+            "dataType": "string",
+            "sourceColumn": "extra_type"
+          },
+          {
+            "name": "batsman_run",
+            "dataType": "int64",
+            "sourceColumn": "batsman_run"
+          },
+          {
+            "name": "extras_run",
+            "dataType": "int64",
+            "sourceColumn": "extras_run"
+          },
+          {
+            "name": "total_run",
+            "dataType": "int64",
+            "sourceColumn": "total_run"
+          },
+          {
+            "name": "bowler_conceded_run",
+            "dataType": "int64",
+            "sourceColumn": "bowler_conceded_run"
+          },
+          {
+            "name": "is_legal_bat_ball",
+            "dataType": "int64",
+            "sourceColumn": "is_legal_bat_ball"
+          },
+          {
+            "name": "is_legal_bowl_ball",
+            "dataType": "int64",
+            "sourceColumn": "is_legal_bowl_ball"
+          },
+          {
+            "name": "is_wide",
+            "dataType": "int64",
+            "sourceColumn": "is_wide"
+          },
+          {
+            "name": "is_noball",
+            "dataType": "int64",
+            "sourceColumn": "is_noball"
+          },
+          {
+            "name": "is_four",
+            "dataType": "int64",
+            "sourceColumn": "is_four"
+          },
+          {
+            "name": "is_six",
+            "dataType": "int64",
+            "sourceColumn": "is_six"
+          },
+          {
+            "name": "is_batter_dismissed",
+            "dataType": "int64",
+            "sourceColumn": "is_batter_dismissed"
+          },
+          {
+            "name": "is_bowler_wicket",
+            "dataType": "int64",
+            "sourceColumn": "is_bowler_wicket"
+          },
+          {
+            "name": "is_super_over",
+            "dataType": "int64",
+            "sourceColumn": "is_super_over"
+          },
+          {
+            "name": "player_out_id",
+            "dataType": "int64",
+            "sourceColumn": "player_out_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dismissal_kind",
+            "dataType": "string",
+            "sourceColumn": "dismissal_kind"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_deliveries_partition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\gross\\\\OneDrive\\\\Desktop\\\\New folder\\\\IPL_Dashboard\\\\data\\\\processed\\\\fact_deliveries.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed1 = Table.TransformColumnTypes(Promoted, {{\"delivery_id\", Int64.Type}, {\"match_id\", Int64.Type}, {\"season_id\", Int64.Type}, {\"innings_no\", Int64.Type}, {\"over_num\", Int64.Type}, {\"ball_num\", Int64.Type}, {\"match_phase\", type text}, {\"batter_id\", Int64.Type}, {\"bowler_id\", Int64.Type}, {\"non_striker_id\", Int64.Type}, {\"batting_team_id\", Int64.Type}, {\"bowling_team_id\", Int64.Type}, {\"extra_type\", type text}, {\"batsman_run\", Int64.Type}, {\"extras_run\", Int64.Type}, {\"total_run\", Int64.Type}, {\"bowler_conceded_run\", Int64.Type}, {\"is_legal_bat_ball\", Int64.Type}, {\"is_legal_bowl_ball\", Int64.Type}, {\"is_wide\", Int64.Type}, {\"is_noball\", Int64.Type}, {\"is_four\", Int64.Type}, {\"is_six\", Int64.Type}, {\"is_batter_dismissed\", Int64.Type}, {\"is_bowler_wicket\", Int64.Type}, {\"is_super_over\", Int64.Type}, {\"player_out_id\", type number}, {\"dismissal_kind\", type text}}, \"en-US\"),",
+                "    Typed2 = Table.TransformColumnTypes(Typed1, {{\"player_out_id\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_player_compare_a",
+        "columns": [
+          {
+            "name": "player_name",
+            "dataType": "string",
+            "sourceColumn": "dim_player[player_name]",
+            "isDataTypeInferred": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_player_compare_a_partition",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "DISTINCT('dim_player'[player_name])"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_player_compare_b",
+        "columns": [
+          {
+            "name": "player_name",
+            "dataType": "string",
+            "sourceColumn": "dim_player[player_name]",
+            "isDataTypeInferred": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_player_compare_b_partition",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "DISTINCT('dim_player'[player_name])"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Value",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "Value",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Matches (Bat)",
+            "expression": "DISTINCTCOUNT(fact_player_match_batting[match_id])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Innings (Bat)",
+            "expression": "COUNTROWS(fact_player_match_batting)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Runs",
+            "expression": "SUM(fact_player_match_batting[runs_scored])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Balls Faced",
+            "expression": "SUM(fact_player_match_batting[balls_faced])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Dismissals",
+            "expression": "SUM(fact_player_match_batting[is_dismissed])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Not Outs",
+            "expression": "SUM(fact_player_match_batting[is_not_out])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Highest Score",
+            "expression": "MAX(fact_player_match_batting[runs_scored])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Highest Score Display",
+            "expression": "VAR MaxRuns = [Highest Score]\nVAR IsNotOutAtMax =\n    CALCULATE(\n        MAX(fact_player_match_batting[is_not_out]),\n        FILTER(\n            fact_player_match_batting,\n            fact_player_match_batting[runs_scored] = MaxRuns\n        )\n    )\nRETURN\nIF(\n    ISBLANK(MaxRuns),\n    BLANK(),\n    IF(IsNotOutAtMax = 1, FORMAT(MaxRuns, \"0\") & \"*\", FORMAT(MaxRuns, \"0\"))\n)",
+            "formatString": "@"
+          },
+          {
+            "name": "Batting Average",
+            "expression": "DIVIDE([Total Runs], [Total Dismissals], BLANK())",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Batting Strike Rate",
+            "expression": "DIVIDE([Total Runs] * 100, [Total Balls Faced], BLANK())",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Total Fours",
+            "expression": "SUM(fact_player_match_batting[fours])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Sixes",
+            "expression": "SUM(fact_player_match_batting[sixes])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Boundary Runs %",
+            "expression": "DIVIDE(([Total Fours] * 4 + [Total Sixes] * 6) * 100, [Total Runs], BLANK())",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Fifties (50s)",
+            "expression": "CALCULATE(\n    COUNTROWS(fact_player_match_batting),\n    fact_player_match_batting[runs_scored] >= 50,\n    fact_player_match_batting[runs_scored] < 100\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Hundreds (100s)",
+            "expression": "CALCULATE(\n    COUNTROWS(fact_player_match_batting),\n    fact_player_match_batting[runs_scored] >= 100\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Batting Runs Rank (Tie-Aware)",
+            "expression": "IF(\n    ISINSCOPE(dim_player[player_name]),\n    RANKX(\n        ALLSELECTED(dim_player[player_name]),\n        [Total Runs],\n        ,\n        DESC,\n        SKIP\n    )\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Wickets",
+            "expression": "SUM(fact_player_match_bowling[wickets_taken])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Legal Balls Bowled",
+            "expression": "SUM(fact_player_match_bowling[legal_balls])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total Overs Display",
+            "expression": "VAR Balls = [Total Legal Balls Bowled]\nRETURN\nQUOTIENT(Balls, 6) + DIVIDE(MOD(Balls, 6), 10)",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Total Runs Conceded",
+            "expression": "SUM(fact_player_match_bowling[runs_conceded])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Bowling Economy Rate",
+            "expression": "DIVIDE([Total Runs Conceded], DIVIDE([Total Legal Balls Bowled], 6, BLANK()), BLANK())",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Bowling Average",
+            "expression": "DIVIDE([Total Runs Conceded], [Total Wickets], BLANK())",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Bowling Strike Rate",
+            "expression": "DIVIDE([Total Legal Balls Bowled], [Total Wickets], BLANK())",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Three Wicket Hauls",
+            "expression": "SUM(fact_player_match_bowling[is_3w_haul])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Four Wicket Hauls",
+            "expression": "SUM(fact_player_match_bowling[is_4w_haul])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Bowling Wickets Rank (Tie-Aware)",
+            "expression": "IF(\n    ISINSCOPE(dim_player[player_name]),\n    RANKX(\n        ALLSELECTED(dim_player[player_name]),\n        [Total Wickets],\n        ,\n        DESC,\n        SKIP\n    )\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Phase Runs (Regular)",
+            "expression": "CALCULATE(\n    SUM(fact_deliveries[batsman_run]),\n    fact_deliveries[is_super_over] = 0\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Phase Strike Rate",
+            "expression": "VAR R = [Phase Runs (Regular)]\nVAR B =\n    CALCULATE(\n        SUM(fact_deliveries[is_legal_bat_ball]),\n        fact_deliveries[is_super_over] = 0\n    )\nRETURN DIVIDE(R * 100, B, BLANK())",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Phase Economy Rate",
+            "expression": "VAR RC =\n    CALCULATE(\n        SUM(fact_deliveries[bowler_conceded_run]),\n        fact_deliveries[is_super_over] = 0\n    )\nVAR LB =\n    CALCULATE(\n        SUM(fact_deliveries[is_legal_bowl_ball]),\n        fact_deliveries[is_super_over] = 0\n    )\nRETURN DIVIDE(RC, DIVIDE(LB, 6, BLANK()), BLANK())",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Player A Runs",
+            "expression": "CALCULATE(\n    [Total Runs],\n    TREATAS(VALUES(dim_player_compare_a[player_name]), dim_player[player_name])\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Player A Batting Avg",
+            "expression": "CALCULATE(\n    [Batting Average],\n    TREATAS(VALUES(dim_player_compare_a[player_name]), dim_player[player_name])\n)",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Player A Strike Rate",
+            "expression": "CALCULATE(\n    [Batting Strike Rate],\n    TREATAS(VALUES(dim_player_compare_a[player_name]), dim_player[player_name])\n)",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Player A Wickets",
+            "expression": "CALCULATE(\n    [Total Wickets],\n    TREATAS(VALUES(dim_player_compare_a[player_name]), dim_player[player_name])\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Player A Economy",
+            "expression": "CALCULATE(\n    [Bowling Economy Rate],\n    TREATAS(VALUES(dim_player_compare_a[player_name]), dim_player[player_name])\n)",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Player B Runs",
+            "expression": "CALCULATE(\n    [Total Runs],\n    TREATAS(VALUES(dim_player_compare_b[player_name]), dim_player[player_name])\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Player B Batting Avg",
+            "expression": "CALCULATE(\n    [Batting Average],\n    TREATAS(VALUES(dim_player_compare_b[player_name]), dim_player[player_name])\n)",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Player B Strike Rate",
+            "expression": "CALCULATE(\n    [Batting Strike Rate],\n    TREATAS(VALUES(dim_player_compare_b[player_name]), dim_player[player_name])\n)",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Player B Wickets",
+            "expression": "CALCULATE(\n    [Total Wickets],\n    TREATAS(VALUES(dim_player_compare_b[player_name]), dim_player[player_name])\n)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Player B Economy",
+            "expression": "CALCULATE(\n    [Bowling Economy Rate],\n    TREATAS(VALUES(dim_player_compare_b[player_name]), dim_player[player_name])\n)",
+            "formatString": "0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures_partition",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "DATATABLE(\"Value\", INTEGER, {{1}})"
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "4ca5e8f1-a84f-465e-adef-1852fdb2b733",
+        "fromTable": "dim_match",
+        "fromColumn": "season_id",
+        "toTable": "dim_season",
+        "toColumn": "season_id"
+      },
+      {
+        "name": "20f8f5f7-9727-498b-adaa-7d1f6422f189",
+        "fromTable": "dim_match",
+        "fromColumn": "venue_id",
+        "toTable": "dim_venue",
+        "toColumn": "venue_id"
+      },
+      {
+        "name": "a659039f-b050-4e09-b371-585653102bd1",
+        "fromTable": "fact_player_match_batting",
+        "fromColumn": "match_id",
+        "toTable": "dim_match",
+        "toColumn": "match_id"
+      },
+      {
+        "name": "fb67feba-2c10-452d-8762-50bbc4c89aa7",
+        "fromTable": "fact_player_match_bowling",
+        "fromColumn": "match_id",
+        "toTable": "dim_match",
+        "toColumn": "match_id"
+      },
+      {
+        "name": "3521ff5c-e100-474c-9833-08af95e04a9b",
+        "fromTable": "fact_deliveries",
+        "fromColumn": "match_id",
+        "toTable": "dim_match",
+        "toColumn": "match_id"
+      },
+      {
+        "name": "7863d47f-1d27-4879-812d-145f5397c017",
+        "fromTable": "fact_player_match_batting",
+        "fromColumn": "batter_id",
+        "toTable": "dim_player",
+        "toColumn": "player_id"
+      },
+      {
+        "name": "b096912a-20e3-418e-a454-a91fca5c0aa3",
+        "fromTable": "fact_player_match_bowling",
+        "fromColumn": "bowler_id",
+        "toTable": "dim_player",
+        "toColumn": "player_id"
+      },
+      {
+        "name": "7e5b024d-3e42-4942-88de-fdf5a6cc4d5e",
+        "fromTable": "fact_player_match_batting",
+        "fromColumn": "batting_team_id",
+        "toTable": "dim_team",
+        "toColumn": "team_id"
+      },
+      {
+        "name": "bf10e689-154a-408d-9a47-2906500bf972",
+        "fromTable": "fact_player_match_bowling",
+        "fromColumn": "bowling_team_id",
+        "toTable": "dim_team",
+        "toColumn": "team_id"
+      }
+    ]
+  }
+}
