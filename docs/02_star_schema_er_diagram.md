@@ -4,7 +4,7 @@
 
 The warehouse follows a **Kimball Star Schema** designed for Oracle SQL and Power BI Direct/Import star-schema modeling:
 
-- **5 Conformed Dimenion Tables**:
+- **5 Conformed Dimension Tables**:
   - `dim_season`: Season calendar (`2008`–`2026`), match count, Orange Cap & Purple Cap metadata.
   - `dim_team`: Canonical franchise master (`team_id`, `team_canonical`, `team_short`, `is_active`, `legacy_names`).
   - `dim_venue`: Standardized stadium and city mapping (`venue_id`, `venue_canonical`, `city_clean`, `country`).
